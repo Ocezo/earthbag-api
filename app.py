@@ -31,7 +31,8 @@ def parse_scores(stdout: str) -> dict:
     patterns = {
         "context_score": r"\[Context Similarity\]\s*Score:\s*([0-9.]+)",
         "derivation_score": r"\[Derivation Analysis\]\s*Score:\s*([0-9.]+)",
-        "ai_image1_score": r"\[AI Generation Suspicion\]\s*Image 1:\s*([0-9.]+)",
+        "ai_global_score": r"\[AI Generation Suspicion\]\s*Score:\s*([0-9.]+)",
+        "ai_image1_score": r"Image 1:\s*([0-9.]+)\s*->",
         "ai_image2_score": r"Image 2:\s*([0-9.]+)\s*->",
     }
 
